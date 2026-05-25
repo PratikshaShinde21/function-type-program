@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Function Types</title>
+</head>
+<body>
+    <script>
+
+        // No Argument No Return
+        let name = prompt("Enter your name: ");
+        function greet() {
+            console.log("Hello,",name,"!");
+        }
+        greet();
+
+        // Argument With Return
+        function add(x, y) {
+            return x + y;
+        }
+        console.log("sum: ",add(5, 10)); 
+
+        // No Argument With Return
+        function getSum() {
+            let p = 5;
+            let q = 5;
+            return p + q;
+        }
+        console.log("sum: ",getSum());
+
+        // Argument No Return
+        function printMult(m, n) {
+            console.log("product: ", m * n);
+        }
+     printMult(5, 2);
+        
+    </script>
+</body>
+</html>
